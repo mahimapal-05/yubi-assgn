@@ -1,0 +1,176 @@
+{
+  "settlement_date": "2026-06-15",
+  "curve": {
+    "curve_id": "IN_SOVEREIGN_ZERO_2026",
+    "as_of_date": "2026-06-15",
+    "interpolation": "MONOTONE_CONVEX",
+    "compounding_freq": 0,
+    "short_rate_vol": 0.012,
+    "points": [
+      { "tenor_years": 0.25, "rate": 0.0635, "instrument_type": "DEPOSIT" },
+      { "tenor_years": 0.5,  "rate": 0.0645, "instrument_type": "DEPOSIT" },
+      { "tenor_years": 1.0,  "rate": 0.0660, "instrument_type": "PAR" },
+      { "tenor_years": 2.0,  "rate": 0.0680, "instrument_type": "PAR" },
+      { "tenor_years": 3.0,  "rate": 0.0692, "instrument_type": "PAR" },
+      { "tenor_years": 5.0,  "rate": 0.0710, "instrument_type": "PAR" },
+      { "tenor_years": 7.0,  "rate": 0.0722, "instrument_type": "PAR" },
+      { "tenor_years": 10.0, "rate": 0.0734, "instrument_type": "PAR" },
+      { "tenor_years": 15.0, "rate": 0.0744, "instrument_type": "PAR" },
+      { "tenor_years": 20.0, "rate": 0.0749, "instrument_type": "PAR" }
+    ]
+  },
+  "bonds": [
+    {
+      "z_spread_bps": 15.0,
+      "term_sheet": {
+        "isin": "IN0020260011",
+        "issuer": "Sovereign G-Sec 2036",
+        "bond_type": "FIXED",
+        "currency": "INR",
+        "face_value": "100",
+        "issue_date": "2024-01-31",
+        "maturity_date": "2036-01-31",
+        "coupon_rate": "0.0726",
+        "frequency": 2,
+        "day_count": "ACT/ACT_ICMA",
+        "business_day_convention": "MODIFIED_FOLLOWING",
+        "calendar_name": "IN_MUMBAI",
+        "end_of_month": true,
+        "stub_type": "SHORT_FRONT",
+        "ex_coupon_days": 5
+      }
+    },
+    {
+      "z_spread_bps": 125.0,
+      "term_sheet": {
+        "isin": "INE001A07ST1",
+        "issuer": "Yubi Infra Step-Up NCD",
+        "bond_type": "STEP_UP",
+        "currency": "INR",
+        "face_value": "100",
+        "issue_date": "2025-03-15",
+        "maturity_date": "2031-03-15",
+        "coupon_rate": "0.0810",
+        "frequency": 4,
+        "day_count": "ACT/365F",
+        "business_day_convention": "MODIFIED_FOLLOWING",
+        "calendar_name": "IN_MUMBAI",
+        "end_of_month": false,
+        "stub_type": "SHORT_FRONT",
+        "step_schedule": [
+          { "effective_date": "2027-03-15", "coupon_rate": "0.0860" },
+          { "effective_date": "2029-03-15", "coupon_rate": "0.0910" }
+        ]
+      }
+    },
+    {
+      "z_spread_bps": 140.0,
+      "term_sheet": {
+        "isin": "INE002B08AM4",
+        "issuer": "Metro Grid Amortizing",
+        "bond_type": "AMORTIZING",
+        "currency": "INR",
+        "face_value": "100",
+        "issue_date": "2025-06-15",
+        "maturity_date": "2030-06-15",
+        "coupon_rate": "0.0840",
+        "frequency": 2,
+        "day_count": "30/360_US",
+        "business_day_convention": "FOLLOWING",
+        "calendar_name": "IN_MUMBAI",
+        "amortization_schedule": [
+          { "payment_date": "2028-06-15", "principal_pct": "0.25" },
+          { "payment_date": "2029-06-15", "principal_pct": "0.25" },
+          { "payment_date": "2030-06-15", "principal_pct": "0.50" }
+        ]
+      }
+    },
+    {
+      "z_spread_bps": 110.0,
+      "term_sheet": {
+        "isin": "INE003C09CL8",
+        "issuer": "Apex FinCorp Callable 2033",
+        "bond_type": "FIXED",
+        "currency": "INR",
+        "face_value": "100",
+        "issue_date": "2025-06-15",
+        "maturity_date": "2033-06-15",
+        "coupon_rate": "0.0875",
+        "frequency": 2,
+        "day_count": "ACT/ACT_ICMA",
+        "business_day_convention": "MODIFIED_FOLLOWING",
+        "calendar_name": "IN_MUMBAI",
+        "embedded_options": [
+          { "option_type": "CALL", "exercise_date": "2029-06-15", "strike_price": "101.50" },
+          { "option_type": "CALL", "exercise_date": "2031-06-15", "strike_price": "100.50" }
+        ]
+      }
+    },
+    {
+      "z_spread_bps": 65.0,
+      "term_sheet": {
+        "isin": "INE004D06FR2",
+        "issuer": "National Bank FRN 2029",
+        "bond_type": "FLOATING",
+        "currency": "INR",
+        "face_value": "100",
+        "issue_date": "2025-06-15",
+        "maturity_date": "2029-06-15",
+        "coupon_rate": "0.0680",
+        "frequency": 4,
+        "day_count": "ACT/360",
+        "business_day_convention": "MODIFIED_FOLLOWING",
+        "calendar_name": "IN_MUMBAI",
+        "spread_bps": "95",
+        "floor_rate": "0.0650",
+        "cap_rate": "0.0950"
+      }
+    },
+    {
+      "z_spread_bps": 90.0,
+      "term_sheet": {
+        "isin": "INE005E05ZC0",
+        "issuer": "Zero Coupon Stripped 2031",
+        "bond_type": "ZERO_COUPON",
+        "currency": "INR",
+        "face_value": "100",
+        "issue_date": "2025-06-15",
+        "maturity_date": "2031-06-15",
+        "coupon_rate": "0.0",
+        "frequency": 0,
+        "day_count": "ACT/365F",
+        "business_day_convention": "MODIFIED_FOLLOWING",
+        "calendar_name": "IN_MUMBAI"
+      }
+    }
+  ],
+  "elasticity_books": [
+    {
+      "isin": "IN0020260011",
+      "issue_size_notional": 5000.0,
+      "auction_format": "UNIFORM_PRICE",
+      "reserve_price": 98.50,
+      "bids": [
+        { "bidder_id": "MF_ALPHA",     "limit_yield": 0.0725, "quantity_notional": 1200.0 },
+        { "bidder_id": "INS_BETA",     "limit_yield": 0.0732, "quantity_notional": 1600.0 },
+        { "bidder_id": "BANK_GAMMA",   "limit_yield": 0.0738, "quantity_notional": 1400.0 },
+        { "bidder_id": "PENSION_DELTA","limit_yield": 0.0744, "quantity_notional": 1500.0 },
+        { "bidder_id": "TREASURY_EPS", "limit_yield": 0.0750, "quantity_notional": 1800.0 },
+        { "bidder_id": "FPI_ZETA",     "limit_yield": 0.0762, "quantity_notional": 1100.0 }
+      ]
+    },
+    {
+      "isin": "INE001A07ST1",
+      "issue_size_notional": 1500.0,
+      "auction_format": "DISCRIMINATORY",
+      "reserve_price": 97.50,
+      "bids": [
+        { "bidder_id": "CREDIT_FUND_A", "limit_price": 100.80, "quantity_notional": 400.0 },
+        { "bidder_id": "WEALTH_DESK_B", "limit_price": 100.25, "quantity_notional": 550.0 },
+        { "bidder_id": "NBFC_TREAS_C",  "limit_price": 99.60,  "quantity_notional": 700.0 },
+        { "bidder_id": "CORP_BOOK_D",   "limit_price": 98.90,  "quantity_notional": 600.0 },
+        { "bidder_id": "HEDGE_DESK_E",  "limit_price": 98.10,  "quantity_notional": 500.0 }
+      ]
+    }
+  ]
+}
